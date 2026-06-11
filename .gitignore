@@ -1,0 +1,13 @@
+env/
+venv/
+*.env
+*.pyenv
+
+*.py[cod]
+
+.idea/
+*.iml
+
+*.log
+
+tmp_data.txt
